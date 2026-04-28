@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div style="margin-bottom: 20px;">
+        <select style="height: 50px; font-size: medium;" id="provedores">
+            <option value="">Selecione uma opção...</option>
+        </select>
+        <br><br>
+        <buton style="border: 1px solid black; padding: 10px; border-radius: 5px; font-size: medium;" type="button" onclick="mostraGrafico()">Exibir Gráfico</button>
+    </div>
+    <div class="grafico-container" style="width: 800px; height: 400px; margin: 0 auto;">
+        <canvas id="meuGrafico"></canvas>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="./graficoDeLinha.js"></script>
+</body>
+</html>
